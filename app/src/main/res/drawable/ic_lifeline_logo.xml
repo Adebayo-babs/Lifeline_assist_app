@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- White cross / plus symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,26 L62,26 L62,46 L82,46 L82,62 L62,62 L62,82 L46,82 L46,62 L26,62 L26,46 L46,46 Z" />
+
+    <!-- Heartbeat line across the cross -->
+    <path
+        android:strokeColor="#D32F2F"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M20,54 L32,54 L38,40 L44,68 L50,48 L56,54 L62,54 L68,54 L74,44 L80,54 L88,54" />
+
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Lifeline_Assist_App" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#D32F2F</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+
+    <!-- Splash screen theme -->
+    <style name="Theme.LifelineAssist.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#D32F2F</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.Lifeline_Assist_App</item>
+    </style>
+</resources>
